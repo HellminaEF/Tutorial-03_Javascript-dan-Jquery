@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.page-box {
+    max-width: 900px;
+    border: 1px solid #bfbfbf;
+    background: #fff;
+}
+
+.box {
+    border: 1px solid #999;
+}
+
+.logo-box {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.right-box {
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.mini-line {
+    width: 120px;
+    height: 12px;
+    border: 1px solid #999;
+}
+
+.nav-box {
+    border: 1px solid #999;
+    padding: 10px 12px;
+    font-weight: 600;
+}
+
+.content-box {
+    padding: 10px;
+}
+
+.content-lines {
+    min-height: 300px;
+    border: 1px solid #999;
+    padding: 5px 10px;
+    font-size: 14px;
+    line-height: 24px;
+
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 23px,
+        #ccc 24px
+    );
+}
+
+.content-lines p {
+    margin: 0;
+}
+
+.separator {
+    height: 4px;
+    background: #111111;
+}
+
+.small-box {
+    width: 45px;
+    height: 50px;
+    background: #8a8a8a;
+    border: 1px solid #666;
+}
+
+/* add new tutorial 03 */
+
+.exercise-heading {
+    font-size: 13px;
+    font-weight: 700;
+    color: #333;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 5px 12px;
+    margin-bottom: 8px;
+}
+
+.ex1-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.ex1-row label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ex1-row input[type="number"] {
+    width: 72px;
+    padding: 4px 8px;
+    border: 1px solid #999;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+}
+
+.btn-ex {
+    padding: 4px 16px;
+    border: 1px solid #555;
+    background: #333;
+    color: #fff;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.btn-ex:hover { background: #111; }
+
+.result-line {
+    border: 1px solid #999;
+    padding: 5px 10px;
+    font-size: 13px;
+    min-height: 28px;
+    background: #fafafa;
+    color: #222;
+}
+
+.btn-align-toggle {
+    padding: 4px 16px;
+    border: 1px solid #555;
+    background: #1a5276;
+    color: #fff;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.btn-align-toggle:hover { background: #154360; }
+
+.btn-color-toggle {
+    padding: 4px 16px;
+    border: 1px solid #555;
+    background: #6c3483;
+    color: #fff;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.btn-color-toggle:hover { background: #512e5f; }
+
+.state-tag {
+    font-size: 11px;
+    color: #555;
+    margin-left: 6px;
+}
+
+.small-box.color-active {
+    background: #c972ff;
+    border-color: #6a1888;
+}

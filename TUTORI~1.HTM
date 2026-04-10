@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial 03 - Javascript & jQuery</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+</head>
+<body>
+    <div class="container page-box my-4 p-3">
+
+        <div class="row align-items-start mb-3">
+            <div class="col-3">
+                <div class="box logo-box">Logo</div>
+            </div>
+            <div class="col-9 d-flex justify-content-end align-items-end gap-2">
+                <div class="right-box">
+                    <div class="mini-line"></div>
+                    <div class="mini-line"></div>
+                    <div class="mini-line"></div>
+                    <div class="mini-line"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-box text-center mb-3">
+            Home &nbsp;&nbsp; About &nbsp;&nbsp; Portfolio &nbsp;&nbsp; Blog &nbsp;&nbsp; Contact
+        </div>
+
+        <div class="exercise-heading">Exercise 1 - Sum of Odd Numbers (JavaScript)</div>
+        <div class="box content-box mb-3">
+            <div class="ex1-row">
+                <label for="minVal">Min :</label>
+                <input type="number" id="minVal" value="1" />
+                <label for="maxVal">Max :</label>
+                <input type="number" id="maxVal" value="8" />
+                <button class="btn-ex" onclick="calculateOddSum()">Calculate</button>
+            </div>
+            <div class="result-line" id="oddResult">Result...</div>
+        </div>
+
+        <div class="exercise-heading">Exercise 2 - jQuery DOM Manipulation</div>
+
+        <div class="mb-2 d-flex gap-2 flex-wrap align-items-center">
+            <div>
+                <button class="btn-align-toggle" id="btnAlign">Change Text Alignment</button>
+                <span class="state-tag" id="alignState">current: left</span>
+            </div>
+            <div>
+                <button class="btn-color-toggle" id="btnColor">Toggle Box Color</button>
+                <span class="state-tag" id="colorState">current: original</span>
+            </div>
+        </div>
+
+        <div class="box content-box mb-3">
+            <div class="content-lines" id="mainContent">
+                <p class="line">Exercise 2</p>
+                <p class="line">Simple layout using CSS and Bootstrap</p>
+                <p class="line">This layout is made as part of the exercise.</p>
+                <p class="line">It shows a simple structure of a web page.</p>
+                <p class="line">The content here is only for demonstration purposes.</p>
+                <p class="line">CSS and Bootstrap are used to arrange the layout.</p>
+                <p class="line">Name: Hellmina Enjelina Fitri | NIM: 103042310013</p>
+            </div>
+        </div>
+
+        <div class="separator mb-3"></div>
+
+        <div class="row justify-content-between">
+            <div class="col-1">
+                <div class="small-box" id="leftBox"></div>
+            </div>
+            <div class="col-1 d-flex justify-content-end">
+                <div class="small-box" id="rightBox"></div>
+            </div>
+        </div>
+        
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" ></script>
+    <script src="script.js"></script>
+</body>
+</html>
